@@ -29,39 +29,33 @@ public class Working_With_BrokenLinks {
 	public static void main(String[] args) {
 		WebDriver driver = new ChromeDriver();
 
-
 		// Navigate to BStackDemo Website
 		driver.get("https://bstackdemo.com/");
 
-
 		// Finding all the available links on webpage
-		List<WebElement> links = driver.findElements(By.tagName("a"));
-
+		List<WebElement> links = driver.findElements(By.tagName("img"));
 
 		// Iterating each link and checkin
 		for (WebElement link : links) {
 			String url = link.getAttribute("href");
 			verifyLink(url);
-			}
+		}
 
+		driver.quit();
+	}
 
-			driver.quit();
-			}
+	public static void verifyLink(String url) {
+		try {
+			URL link = new URL(url);
+			HttpURLConnection httpURLConnection = (HttpURLConnection) link.openConnection();
 
-
-			public static void verifyLink(String url) {
-			try {
-				URL link = new URL(url);
-				HttpURLConnection httpURLConnection = (HttpURLConnection) link.openConnection();
-
-
-				if (httpURLConnection.getResponseCode() == 200) {
+			if (httpURLConnection.getResponseCode() == 200) {
 				System.out.println(url + " - " + httpURLConnection.getResponseMessage());
-				} else {
+			} else {
 				System.out.println(url + " - " + httpURLConnection.getResponseMessage() + " - " + "is a broken link");
-				}
-				} catch (Exception e) {
-				System.out.println(url + " - " + "is a broken link");
 			}
+		} catch (Exception e) {
+			System.out.println(url + " - " + "is a broken link");
+		}
 	}
 }

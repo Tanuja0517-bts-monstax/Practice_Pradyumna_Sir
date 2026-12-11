@@ -1,7 +1,6 @@
 package seleniumScripts;
 
 import org.openqa.selenium.By;
-import org.openqa.selenium.Dimension;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -15,7 +14,7 @@ public class Working_With_CustomWaitExample {
 
 		// Custom Wait Call
 		WebElement element = waitForElement(driver, elementLocator, 10); // wait up to 10 seconds
-
+ 
 		if (element != null) {
 			element.click();
 			System.out.println("Element clicked.");

@@ -24,7 +24,7 @@ public class Working_With_Nested_ShadowRootElement {
 		
 		//closed shadow root
 		Actions act =new Actions(driver);
-		act.sendKeys(ele, Keys.TAB,"hi").perform();
+		act.sendKeys(ele, Keys.TAB,"hi",Keys.TAB,"bye").perform();
 		
 		//driver.findElement(By.cssSelector(".shadowInner")).sendKeys(Keys.TAB,"hiii");
 	}

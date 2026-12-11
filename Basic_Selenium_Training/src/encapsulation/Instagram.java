@@ -29,6 +29,15 @@ public class Instagram {
 			System.out.println("Unauthorised user");
 	}
 	
+	public void setBio(String pwd,String newBio) {
+		if(pwd.equals(password)) {
+			bio=newBio;
+			System.out.println("Bio has been updated");
+		}
+		else 
+			System.out.println("Unauthorised user");
+	}
+	
 	public String getUsername() {
 		return username;
 	}
@@ -42,5 +51,13 @@ public class Instagram {
 	
 	public String getBio() {
 		return bio;
+	}
+	
+	private void m1() {
+		System.out.println("m1");
+	}
+	
+	public void getM1() {
+		m1();
 	}
 }

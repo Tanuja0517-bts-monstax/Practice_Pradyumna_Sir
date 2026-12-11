@@ -19,7 +19,7 @@ public class WorkingWith_RelativeLocator {
 		//WebElement ele=driver.findElement(By.xpath("//label[text()='Email Id']"));
 		Thread.sleep(5000);*/
 		driver.findElement(RelativeLocator.with(By.xpath("//a[contains(text(),'Computers')]")).toLeftOf(By.xpath("//a[contains(text(),'Electronics')]")).toRightOf(By.xpath("//a[contains(text(),'Books')]"))).click();
-		Thread.sleep(5000);
+		Thread.sleep(5000); 	
 		driver.quit();
 	}
 }

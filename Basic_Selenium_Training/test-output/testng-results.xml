@@ -1,17 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-24T13:19:14 IST" name="Default suite" finished-at="2025-11-24T13:19:29 IST" duration-ms="14178">
+  <suite started-at="2026-07-23T13:22:00 IST" name="Default suite" finished-at="2026-07-23T13:22:14 IST" duration-ms="13777">
     <groups>
     </groups>
-    <test started-at="2025-11-24T13:19:14 IST" name="Default test" finished-at="2025-11-24T13:19:29 IST" duration-ms="14178">
-      <class name="seleniumScripts.Working_With_JavascriptExecutor_Test">
-        <test-method signature="login()[pri:0, instance:seleniumScripts.Working_With_JavascriptExecutor_Test@71238fc2]" started-at="2025-11-24T13:19:14 IST" name="login" finished-at="2025-11-24T13:19:29 IST" duration-ms="14118" status="PASS">
+    <test started-at="2026-07-23T13:22:00 IST" name="Default test" finished-at="2026-07-23T13:22:14 IST" duration-ms="13777">
+      <class name="TestNgFeature.Working_With_DataProvider">
+        <test-method signature="show()[pri:0, instance:TestNgFeature.Working_With_DataProvider@7a5ceedd]" started-at="2026-07-23T13:22:00 IST" name="show" finished-at="2026-07-23T13:22:00 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- show -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestNgFeature.Working_With_DataProvider@7a5ceedd]" started-at="2026-07-23T13:22:00 IST" name="login" data-provider="TestData" finished-at="2026-07-23T13:22:09 IST" depends-on-methods="TestNgFeature.Working_With_DataProvider.show" duration-ms="8430" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sonawaletanuja55@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Tanuja@0803]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-      </class> <!-- seleniumScripts.Working_With_JavascriptExecutor_Test -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestNgFeature.Working_With_DataProvider@7a5ceedd]" started-at="2026-07-23T13:22:09 IST" name="login" data-provider="TestData" finished-at="2026-07-23T13:22:14 IST" depends-on-methods="TestNgFeature.Working_With_DataProvider.show" duration-ms="5294" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sonawaletanuja45@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Tanuja@45]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- TestNgFeature.Working_With_DataProvider -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

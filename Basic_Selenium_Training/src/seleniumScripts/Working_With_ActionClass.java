@@ -1,5 +1,6 @@
 package seleniumScripts;
 
+import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
@@ -11,7 +12,7 @@ public class Working_With_ActionClass {
 		
 		WebDriver driver=new ChromeDriver();
 		driver.manage().window().maximize();
-		
+	
 		//Launch URL
 		driver.get("https://demowebshop.tricentis.com/");
 		
