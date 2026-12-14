@@ -2,6 +2,7 @@ package arrays;
 
 public class First5EvenInArray {
 	public static void main(String[] args) {
+		System.out.println("Byeeee");
 		int num=1;
 		int arr[]=new int[5];
 		for(int i=0;i<arr.length;i++) {
